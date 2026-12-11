@@ -815,6 +815,18 @@
                 <graph_kv key="0xA3000000" value="0xA300000D"/>
             </keys_and_values>
         </device>
+        <device id="PAL_DEVICE_OUT_DUMMY">
+            <keys_and_values>
+                <!-- DEVICERX - DUMMY_RX -->
+                <graph_kv key="0xA2000000" value="0xA200000C"/>
+            </keys_and_values>
+        </device>
+        <device id="PAL_DEVICE_IN_DUMMY">
+            <keys_and_values>
+                <!-- DEVICETX - DUMMY_TX -->
+                <graph_kv key="0xA3000000" value="0xA3000010"/>
+            </keys_and_values>
+        </device>
     </devices>
     <devicepps>
         <!-- OUT Speaker DevicePPs -->
@@ -1288,6 +1300,12 @@
                 <!-- DEVICEPP_TX - DEVICEPP_TX_RECORDING_DUALADC -->
                 <graph_kv key="0xAD000000" value="0xAD000200"/>
             </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_DEEP_BUFFER" CustomConfig="cts-route">
+                <!-- DEVICETX - SPEAKER_MIC -->
+                <graph_kv key="0xA3000000" value="0xA3000001"/>
+                <!-- DEVICEPP_TX - DEVICEPP_TX_PCM_RECORD -->
+                <graph_kv key="0xB1000000" value="0xB1000001"/>
+            </keys_and_values>
             <keys_and_values StreamType="PAL_STREAM_COMPRESSED" CustomConfig="camcorder_landscape">
                 <!-- DEVICETX - SPEAKER_MIC -->
                 <graph_kv key="0xA3000000" value="0xA3000001"/>
@@ -1496,9 +1514,15 @@
                 <!-- DEVICEPP_TX - DEVICEPP_TX_AUDIO_FLUENCE_ENDFIRE -->
                 <graph_kv key="0xAD000000" value="0xAD000003"/>
             </keys_and_values>
-            <keys_and_values StreamType="PAL_STREAM_RAW,PAL_STREAM_ULTRA_LOW_LATENCY" CustomConfig="cts-route">
+            <keys_and_values StreamType="PAL_STREAM_ULTRA_LOW_LATENCY" CustomConfig="cts-route">
                 <!-- DEVICETX - HEADPHONE_MIC -->
                 <graph_kv key="0xA3000000" value="0xA3000003"/>
+            </keys_and_values>
+            <keys_and_values StreamType="PAL_STREAM_RAW" CustomConfig="cts-route">
+                <!-- DEVICETX - HEADPHONE_MIC -->
+                <graph_kv key="0xA3000000" value="0xA3000003"/>
+                <!-- DEVICEPP_TX - DEVICEPP_TX_AUDIO_FLUENCE_ENDFIRE_CTS -->
+                <graph_kv key="0xAD000000" value="0xAD001A00"/>
             </keys_and_values>
         </devicepp>
         <!-- IN USB device and USB headset DevicePPs -->

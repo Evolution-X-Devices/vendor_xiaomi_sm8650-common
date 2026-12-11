@@ -319,7 +319,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sm8650-common/proprietary/vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2audio@1.0-service.rc \
     vendor/xiaomi/sm8650-common/proprietary/vendor/etc/init/vendor.qti.qspmhal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspmhal-service.rc \
     vendor/xiaomi/sm8650-common/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
-    vendor/xiaomi/sm8650-common/proprietary/vendor/etc/init/vendor.qti.sla.service@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.sla.service@1.0-service.rc \
     vendor/xiaomi/sm8650-common/proprietary/vendor/etc/init/vendor.qti.tftp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.tftp.rc \
     vendor/xiaomi/sm8650-common/proprietary/vendor/etc/init/vendor.rongcard.eid@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.rongcard.eid@1.0-service.rc \
     vendor/xiaomi/sm8650-common/proprietary/vendor/etc/init/vendor.sensors.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.qti.rc \
@@ -602,8 +601,6 @@ PRODUCT_PACKAGES += \
     libdiag \
     libdigital-dimming \
     libdisp-aba \
-    libdisplayconfig.qti \
-    libdisplaydebug \
     libdisplayfeature \
     libdisplayfeatureservice \
     libdisplayqos \
@@ -643,14 +640,12 @@ PRODUCT_PACKAGES += \
     libgps.utils \
     libgpt \
     libgpudataproducer \
-    libgralloc.qti \
     libgsl \
     libhdcp1prov \
     libhdcp2p2prov \
     libhdcpsrm \
     libhdr_backlight_adapter \
     libhdr_tm \
-    libhistogram \
     libidl \
     libintervmipc \
     libizat_client_api \
@@ -799,14 +794,12 @@ PRODUCT_PACKAGES += \
     libqcrildataaidl \
     libqcrildatactl \
     libqcrildataqos \
-    libqdMetaData \
     libqdcm-algo \
     libqdcm-json-mode-parser \
     libqdcm-mode-parser \
     libqdi \
     libqdp \
     libqdpr \
-    libqdutils \
     libqesdk2_0 \
     libqisl \
     libqmi \
@@ -855,14 +848,10 @@ PRODUCT_PACKAGES += \
     libscveObjectSegmentation \
     libscveObjectTracker \
     libscveObjectTracker_stub \
-    libsdedrm \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \
-    libsdmcore \
-    libsdmdal \
     libsdmextension \
-    libsdmutils \
     libsdsprpc \
     libsensor_calibration \
     libsensorcal \
@@ -922,15 +911,12 @@ PRODUCT_PACKAGES += \
     libvideotxr \
     libvideoutils \
     libvmfilexfer \
-    libvmmem \
     libvppclient \
     libvppcommon \
     libvpphcp \
     libvpphvx \
     libvppimmotion \
     libvpplibrary \
-    libvui_intf \
-    libwfdaac_vendor \
     libwfdcodecv4l2_proprietary \
     libwfdcommonutils_proprietary \
     libwfdconfigutils_proprietary \
@@ -988,24 +974,16 @@ PRODUCT_PACKAGES += \
     qtiwakelock \
     sensors.qsh \
     libasphere \
-    libaudiopreprocessing \
-    libbundlewrapper \
     libdlbvol \
-    libdownmix \
-    libdynproc \
-    libeffectproxy \
     libhwdap \
-    libldnhncr \
     libmisoundfx_n2 \
     libquasar \
-    libreverbwrapper \
     libshoebox \
     libspatializer \
     libspatializer_fx \
     libswgamedap \
     libswspatializer \
     libswvqe \
-    libvisualizer \
     vendor.display.color@1.0 \
     vendor.display.color@1.1 \
     vendor.display.color@1.2 \
@@ -1181,8 +1159,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qesdsys-V4-ndk \
     vendor.qti.qspmhal-V1-ndk \
     vendor.qti.qspmhal-impl \
-    vendor.qti.sla.service@1.0-impl \
-    vendor.qti.sla.service@1.0 \
     vendor.qti.voiceprint@1.0 \
     vendor.rongcard.eid-V1-ndk_platform \
     vendor.xiaomi.hardware.aidl.mtdservice-V1-ndk_platform \
@@ -1204,7 +1180,6 @@ PRODUCT_PACKAGES += \
     libimscamera_jni \
     libimsmedia_jni \
     libmmosal \
-    libmmparser_lite \
     libmmrtpdecoder \
     libmmrtpencoder \
     libwfdavenhancements \
@@ -1300,7 +1275,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss-service \
     vendor.xiaomi.hardware.framecapturemanager-V1-ndk \
     vendor.xiaomi.hardware.mediaeventgatherservice-V1-ndk \
-    com.google.android.widevine.nonupdatable \
+    com.google.android.widevine.lazy \
     CACertService \
     CneApp \
     IWlanService \
@@ -1311,7 +1286,6 @@ PRODUCT_PACKAGES += \
     uimgbaservice \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \
-    QtiTelephonyService \
     QtiTelephony \
     WfdService \
     ims \
@@ -1451,7 +1425,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.alarm-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
     vendor.qti.hardware.display.color-service \
-    vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.factory-service \
     vendor.qti.hardware.factory@1.0-service \
     vendor.qti.hardware.iop@2.0-service \
@@ -1466,7 +1439,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.trustedui-aidl-service-qti \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
-    vendor.qti.sla.service@1.0-service \
     vendor.rongcard.eid@1.0-service \
     vendor.xiaomi.hardware.displayfeature_aidl-service \
     ims-dataservice-daemon \
@@ -1496,7 +1468,6 @@ PRODUCT_PACKAGES += \
     mlid \
     mmid \
     nicmd \
-    nqnfcinfo \
     nv_mac \
     pd-mapper \
     pm-proxy \

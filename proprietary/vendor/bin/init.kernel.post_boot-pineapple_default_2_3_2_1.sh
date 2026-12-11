@@ -345,7 +345,7 @@ enable_thp()
 {
 	# Enable THP
 	ProductName=`getprop ro.product.name`
-	if [ "$ProductName" == "zorn" ] || [ "$ProductName" == "shennong" ] || [ "$ProductName" == "houji" ]; then
+	if [ "$ProductName" == "zorn" ] || [ "$ProductName" == "shennong" ] || [ "$ProductName" == "houji" ] || [ "$ProductName" == "goku" ] || [ "$ProductName" == "manet" ] || [ "$ProductName" == "ruyi" ]; then
 		echo never > /sys/kernel/mm/transparent_hugepage/enabled
 	else
 		echo always > /sys/kernel/mm/transparent_hugepage/enabled
