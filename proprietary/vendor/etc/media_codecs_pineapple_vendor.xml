@@ -117,9 +117,6 @@
 -->
 
 <MediaCodecs>
-    <Include href="media_codecs_google_audio.xml" />
-    <Include href="media_codecs_vendor_audio.xml" />
-    <Include href="media_codecs_google_telephony.xml" />
     <Include href="media_codecs_c2_audio.xml" />
     <Include href="media_codecs_dolby_audio.xml" /><!-- DOLBY ADD -->
     <Include href="media_codecs_mi_c2_audio.xml" />
@@ -470,5 +467,4 @@
             <Limit name="performance-point-7680x4320" value="30" />
         </MediaCodec>
     </Encoders>
-    <Include href="media_codecs_google_c2.xml" />
 </MediaCodecs>
